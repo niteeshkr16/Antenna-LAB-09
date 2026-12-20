@@ -72,22 +72,6 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ---
 
-## Design Specifications
-
-| Parameter | Value |
-|---|---|
-| Resonant frequency, f_r | ______ GHz |
-| Dielectric constant, ε_r | ______ (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
-| Substrate height, h | ______ mm |
-| Patch width, W | ______ mm |
-| Patch length, L | ______ mm |
-| Ground plane dimensions, L_g × W_g | ______ mm |
-| Feed type | Microstrip inset feed / Coaxial probe feed |
-| Feed line width (50 Ω) | ______ mm |
-| Feed point / inset depth | ______ mm |
-
----
-
 ## Procedure
 
 1. **Launch Ansys HFSS** and create a new project. Insert an **HFSS Design** with solution type **Driven Terminal** or **Driven Modal**.
@@ -119,23 +103,16 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 ---
 
 ## Observations
-
-*(Include your own table / plots relevant to the experiment.)*
-
-
+<img width="520" height="779" alt="WhatsApp Image 2026-12-20 at 2 06 01 PM" src="https://github.com/user-attachments/assets/1b1ff57f-8fe6-47d8-aaef-04492c8533d8" />
+<img width="519" height="779" alt="WhatsApp Image 2026-12-20 at 2 06 01 PM (1)" src="https://github.com/user-attachments/assets/63a3cbd8-aa76-42e0-92cc-07aee4ccb1fc" />
 
 ### Graphs
 
-
 * S11 vs frequency
-*(Include your own graph)*
 
 * VSWR vs frequency
-*(Include your own graph)*
 
 * 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
-
 
 ---
 
@@ -147,18 +124,6 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 4. Check the port impedance and de-embedding settings before reading S11/VSWR values.
 5. Validate the geometry (no overlapping or unassigned boundaries) before analysis.
 
-## Result
-
-Resonant Frequency = GHz  
-
-Return loss = dB
-
-VSWR = 
-
-Gain = 
-
-
 ## Conclusion
-
-A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
-
+A rectangular microstrip patch antenna was designed and simulated at 2.4 GHz using Ansys HFSS.
+<img width="705" height="470" alt="WhatsApp Image 2026-12-20 at 2 06 01 PM (2)" src="https://github.com/user-attachments/assets/5bc43bd0-2d15-403b-976b-70ea5ddf002f" />
